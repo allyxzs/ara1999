@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="266" viewBox="0 0 720 266">
+<rect width="720" height="266" fill="#0b0f17"/>
+<text x="24" y="34" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e8edf5">Agents per language (1900-1998)</text>
+<text x="24" y="78" font-family="sans-serif" font-size="15" fill="#9fb0c7">Go</text>
+<rect x="170" y="56" width="460.0" height="34" rx="8" fill="#f87171"/>
+<text x="640.0" y="78" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">25</text>
+<text x="24" y="126" font-family="sans-serif" font-size="15" fill="#9fb0c7">TypeScript</text>
+<rect x="170" y="104" width="460.0" height="34" rx="8" fill="#f87171"/>
+<text x="640.0" y="126" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">25</text>
+<text x="24" y="174" font-family="sans-serif" font-size="15" fill="#9fb0c7">Python</text>
+<rect x="170" y="152" width="460.0" height="34" rx="8" fill="#f87171"/>
+<text x="640.0" y="174" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">25</text>
+<text x="24" y="222" font-family="sans-serif" font-size="15" fill="#9fb0c7">Rust</text>
+<rect x="170" y="200" width="441.6" height="34" rx="8" fill="#f87171"/>
+<text x="621.6" y="222" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">24</text>
+</svg>
